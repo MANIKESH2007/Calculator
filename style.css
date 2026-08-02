@@ -1,0 +1,102 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #E8EDF5, #F8FAFC);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1.8fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr;
+    grid-template-areas: "inputbox inputbox inputbox inputbox" ". . . ." ". . . ." ". . . box8" ". . . box8" ". . . box8";
+    border: 40px solid #475569;
+    border-radius: 16px;
+    background: #475569;
+    gap: 4px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .25);
+}
+
+.container>button {
+    min-width: 100px;
+    min-height: 70px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0.5px solid #475569;
+    transition: .25s;
+    border-radius: 12px;
+}
+
+.item8 {
+    grid-area: box8;
+    background: #10B981;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    border-bottom-right-radius: 16px
+}
+
+.num{
+    background: #52627A;
+    color: white;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+
+}
+
+.item1,
+.item2,
+.item3,
+.item4 {
+    background: #FB923C;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.item17 {
+    background: #EF4444;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+
+input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: inputbox;
+    background-color: #0F172A;
+    text-align: right;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+    border: none;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    padding: 20px;
+}
+
+input:focus {
+    outline: none;
+}
+
+input::placeholder {
+    color: #FFFFFF;
+    font-size: 3rem;
+}
+
+.num0 {
+    border-bottom-left-radius: 16px;
+}
+
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    cursor: pointer;
+}
